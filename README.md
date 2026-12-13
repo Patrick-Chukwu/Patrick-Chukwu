@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi+there!+I+am+Patrick)](https://git.io/typing-svg)
 
-### Software Engineer | Product Builder | Founder
+### Software Engineer | Product Builder
 
 I build digital products that solve real problems, with a particular interest in software engineering, education, AI, and interactive learning.
 
